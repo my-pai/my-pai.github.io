@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PAI Final Project: Me and My Popcorn</title>
+    <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    /* Tab Button Bar */
+    .tab-buttons {
+      display: flex;
+      border-bottom: 2px solid #ccc;
+    }
+
+    .tab-btn {
+      padding: 10px 20px;
+      cursor: pointer;
+      border: none;
+      background: #A0D199;
+      font-size: 16px;
+      margin-right: 4px;
+      border-radius: 6px 6px 0 0;
+    }
+
+    .tab-btn:hover {
+      background: #ffffb3;
+    }
+
+    /* Active Tab Button */
+    .tab-btn.active {
+      background: darkgreen;
+      color: white;
+      font-weight: bold;
+    }
+
+    /* Tab Content Panels */
+    .tab-panel {
+      display: none; /* Hidden by default */
+      padding: 20px;
+      border: none /*1px solid #ccc */;
+      border-top: none;
+    }
+
+    /* Show only the active panel */
+    .tab-panel.active {
+      display: block;
+    }
+  </style>
+
+<!-- Blocks search engine indexing and link crawling -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noai, noimageai">
+<meta name="robots" content="nosnippet">
+
+</head>
+<body>
+
+
+  <!-- Tab Navigation -->
+  <div class="tab-buttons" role="tablist">
+    <button class="tab-btn " data-target="tab1" role="tab"> <b>Project Overview</b> </button>
+    <button class="tab-btn active" data-target="tab2" role="tab"> <b>The Thumbnail </b> </button>
+    <button class="tab-btn" data-target="tab3" role="tab"><b> The Video </b> </button>
+
+      <button class="tab-btn" data-target="tab4" role="tab"> <b>The Writeup </b> </button>
+    <button class="tab-btn " data-target="tab5" role="tab"> <b>The Data </b> </button>
+    <button class="tab-btn" data-target="tab6" role="tab"> <b> The Model </b> </button>
+    <button class="tab-btn" data-target="tab7" role="tab"> <b> PAI Graduate </b> </button>
+
+  
+  </div>
+
+  <!-- Tab Content -->
+  <div id="tab1" class="tab-panel" role="tabpanel" style="background-color:#ffffb3;">
+
+       <img src="help_me.png" alt="can you help me?" width="250" style="float: right; margin-left: 150px;">
+     
+
+        <center>
+            <table style="color: black; font-family: 'Blippo', cursive; font-size: 19px; background-color: #A0D199; display: flex; align-items: center;">
+            <tr>
+                <td>
+                    <b>The question:</b> can you pop all corn kernels 
+                    without any burnt ones?
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+        <b>Why:</b> life saving during pandemics.
+                    
+                </td>
+            </tr>
+
+        
+            <tr>
+                <td>
+                    <b>How:</b> corn is one of the emergency food for its long
+shelf life.
+                </td>
+            </tr>         
+
+            <tr>
+                <td>
+                    <b>Hunger:</b> saving a seed is saving a soul in hunger.
+                </td>
+            </tr>         
+
+            <tr>
+                <td>
+                    <b>Food Preservation:</b> saving seeds from burn and loss is saving food.
+                </td>
+            </tr>         
+                
+            
+            </table>
+    </center>
+        
+    </p>
+
+<footer style="text-align: center; padding: 7px; color: #A0D199; font-size: 14px;">
+   pai final project: me and my popcorn &copy; dec 2026
+</footer>
+
+      
+  </div>
+
+  <div id="tab2" class="tab-panel active" role="tabpanel" style="background-color:#ffffb3;">
+  
+      <p>
+      <center>
+      <img src="thumbnail.jpg" alt="PAI Project Thumbnail" width="700" height="430">
+      </center>
+          </p>
+
+<footer style="text-align: center; padding: 7px; color: #A0D199; font-size: 14px;">
+   pai final project: me and my popcorn &copy; dec 2026
+</footer>
+
+      
+  </div>
+
+  <div id="tab3" class="tab-panel" role="tabpanel" style="background-color:#ffffb3;">
+    
+<p>
+
+    <center>
+    <video width="700" height="430" controls>
+    <source src="thevideo.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+    </video>
+        </center>
+    
+    
+</p>
+
+<footer style="text-align: center; padding: 7px; color: #A0D199; font-size: 14px;">
+   pai final project: me and my popcorn &copy; dec 2026
+</footer>
+
+      
+  </div>
+
+  <div id="tab4" class="tab-panel" role="tabpanel" style="background-color:#ffffb3;">    
+
+<iframe 
+  src="thewriteup.pdf" 
+  title="The Writeup" 
+  width="100%" 
+  height="600px" 
+  style="border: none;">
+</iframe>
+<br>
+<br>
+<!-- Always include a fallback download link for mobile browsers -->
+<table>
+    <tr>
+        <td style="text-align: center; padding: 7px; background-color: #A0D199; color: black; font-size: 14px;">
+        <a href="thewriteup.pdf" target="_blank" rel="noopener"
+       style="color: black;" onclick="this.style.color='green'" 
+       title="The Writeup"><b>Download the PDF</b></a>
+            
+        </td>
+    </tr>
+</table>      
+
+
+
+<footer style="text-align: center; padding: 7px; color: #A0D199; font-size: 14px;">
+   pai final project: me and my popcorn &copy; dec 2026
+</footer>
+
+  </div>
+    
+    
+  <div id="tab5" class="tab-panel" role="tabpanel" style="background-color:#ffffb3;">
+
+<p style="color: black; font-family: 'Blippo', cursive; font-size: 19px; background-color: #A0D199; height: 60px; display: flex; align-items: center; font-weight: bold;">
+
+The dataset used to train and test the model.
+
+    <img src="the_dataset.png" alt="the dataset" width="250" height="180" style="float: right; margin-left: 150px;">
+</p>
+
+      
+      <br>
+        <a href="thedataset3550.json" style="color: black;" onclick="this.style.color='green'" title="The Full Dataset">
+The <strong style="font-size: 25px;">Full</strong> Dataset with Labels <br><b>(3550 rows; Label 1: 1774, Label 0: 1776)</b> </a>
+        <button onclick="previewInIframefull()" 
+                style="background-color: green; color: white;">
+                <b>Preview Full Dataset </b>
+        </button>
+
+      <br>
+        <a href="thetraindataset2662.json" style="color: black;" onclick="this.style.color='green'" title="The Train Dataset">
+The <strong style="font-size: 25px;">Train</strong> Data with Labels <br><b>(2662 rows; Label 1: 1332, Label 0: 1330)</b></a>
+
+      <button onclick="previewInIframetrain()"
+                style="background-color: green; color: white;">
+                <b>Preview Train Dataset </b>
+        </button>
+
+      <br>
+        <a href="thetestdataset888.json" style="color: black;" onclick="this.style.color='green'" title="The Test Dataset">
+    The <strong style="font-size: 25px;">Test</strong> Data with Labels 
+<br><b>(888 rows; Label 1: 442, Label 0: 446)</b></a>
+      <button onclick="previewInIframetest()"
+              style="background-color: green; color: white;">
+             <b> Preview Test Dataset </b>
+      </button>
+<br><br>
+      <center>
+<iframe id="json-frame" width="30%" height="300" style="border: 5px solid; color: green;"></iframe>
+
+          </center>
+          
+<script>
+  function previewInIframefull() {
+    document.getElementById("json-frame").src = "./thedataset3550.json";
+  }
+
+  function previewInIframetrain() {
+    document.getElementById("json-frame").src = "./thetraindataset2662.json";
+  }
+
+  function previewInIframetest() {
+    document.getElementById("json-frame").src = "./thetestdataset888.json";
+  }
+    
+</script>
+
+
+<footer style="text-align: center; padding: 7px; color: #A0D199; font-size: 14px;">
+   pai final project: me and my popcorn &copy; dec 2026
+</footer>
+      
+      
+  </div>
+
+<!--
+===================================================
+=================================================== 
+=================================================== 
+=================================================== 
+-->
+    
+  <div id="tab6" class="tab-panel" role="tabpanel" style="background-color:#ffffb3;">
+      
+<p style="color: black; font-family: 'Blippo', cursive; font-size: 19px; background-color: #A0D199; height: 60px; display: flex; align-items: center; font-weight: bold;">
+    
+    <!--vertical-align: center; align-items: center; place-items: center; justify-content: center;">
+      -->  
+    Is the Corn within Half the Pot Area? 
+    <img src="the_model.png" alt="how is my outfit?" width="250" style="float: right; margin-left: 150px;">
+</p>
+
+<p style="color:black; font-family: 'Blippo', cursive; font-size: 16px; background-color: #ffffb3; text-align: left;">
+
+<b> Exact rule (the guessed score)</b> 
+<br>
+
+Label 1: if the corn count is less than or equal to half of the pot area (Corn ≤ π × (Pot / 2)² / 2). 
+<br>
+Label 0: otherwise. <br>
+<small> <i>Threshold 50%: predicted result is 1 (all pop) if p ≥ 50%; otherwise, 0 (some burns, not all pop). Test accuracy at the 50% threshold is 97.6%.
+</i></small>
+      </p>
+<p  style="color:yellow; font-family: 'Blippo', cursive; font-size: 19px; background-color: black; text-align: center">
+    <b>Fit Model (p) </b>= <b style="color: white;">−0.0624</b>
+                           <b style="color: white;"> + 3.5985</b>*
+                            <b><span style="color: yellow;">Pot</span></b> 
+                           <b style="color: white;"> - 7.6331</b>*
+                             <span style="color: yellow;"><b>Corn </b> </span>
+ </p>
+
+
+
+
+      
+<p style="color:black; font-family: 'Blippo', cursive; font-size: 16px; background-color: #ffffb3; text-align: left;">
+    
+      <p>Choose a pot diameter (width) and a corn kernel count <br>
+    <small>to compute the prediction of pops and burns</small>
+      </p>
+
+    
+<label><b>Pot</b> (16–32) <input type="number" id="pn" min="16" max="32" value="24"><input type="range" id="pr" min="16" max="32" value="24" aria-label="Pot slider" style="accent-color:#A0D199; background-color:#ffffb3;"></label>
+<br>
+<br>      
+    
+<label> <b>Corns</b> (1–804) <input type="number" id="cn" min="1" max="804" value="200"><input type="range" id="cr" min="1" max="804" value="200" aria-label="Corn slider" style="accent-color:#A0D199; background-color:#ffffb3;"></label>
+
+<br>      
+       
+
+      <table style="margin: 0 auto; width: 50%; 
+          border: 3px solid black;">
+          <caption>
+              <b>Model Probability</b>
+          </caption>
+          <tr >
+              <th style="margin: 0 auto; width: 50%; 
+          border: 3px solid black; background-color: #A0D199;">
+                  p <br> label = 1
+                  
+              </th>
+              <th style="margin: 0 auto; width: 50%; 
+          border: 3px solid black; background-color: #A0D199;">
+                  1 - p <br> label = 0
+              </th>
+          </tr>
+          <tr>
+              <td style="margin: 0 auto; width: 50%; 
+          border: 3px solid black; background-color: white;">
+                  <center>
+                <output id="prob"></output>
+                </center>
+              </td>
+              <td style="margin: 0 auto; width: 50%; 
+          border: 3px solid black; background-color: white;">
+                  <center>
+                 <output id="comp"></output> 
+                      </center>
+              </td>
+          </tr>
+
+      </table>
+
+      <table style="margin: 0 auto; width: 50%; 
+          border: 3px solid black; ">
+          <tr >
+              <th style="margin: 0 auto; width: 50%; 
+          border: 3px solid black; background-color: #A0D199;">
+                  predicted <br> result
+                  
+              </th>
+              <th  style="margin: 0 auto; width: 50%; 
+          border: 3px solid black; background-color: #A0D199;">
+                  exact rule <br> result
+              </th>
+          </tr>
+          <tr>
+              <td style="margin: 0 auto; width: 50%; 
+          border: 3px solid black; background-color: white;">
+                  <center>
+                <output id="presult"></output>
+                    </center>
+              </td>
+              <td style="margin: 0 auto; width: 50%; 
+          border: 3px solid black; background-color: white;" id="wrongmodel">
+                  <center>
+                 <output id="exactrule"></output> 
+                      </center>
+              </td>
+          </tr>
+
+      </table>      
+
+
+<table style="margin: 0 auto;  
+          border: 3px solid black;">
+    <tr>
+        <th style="margin: 0 auto; width: 25%; 
+          border: 3px solid black; background-color: #A0D199;">
+            corns
+        </th>
+        <th style="margin: 0 auto; width: 25%; 
+          border: 3px solid black; background-color: #A0D199;">
+            pot <br> width
+        </th>
+        <th style="margin: 0 auto; width: 25%; 
+          border: 3px solid black; background-color: #A0D199;">
+            pot area
+        </th>
+        <th style="margin: 0 auto;  width: 25%; 
+          border: 3px solid black; background-color: #A0D199;">
+            <b>half</b> pot area
+        </th>
+
+    </tr>
+    <tr>
+        <td style="margin: 0 auto; 
+          border: 3px solid black; background-color: white;">
+            <center>
+            <output id="corns"></output> 
+                </center>
+        </td>
+        <td style="margin: 0 auto;  
+          border: 3px solid black; background-color: white;">
+            <center>
+            <output id="potwidth"></output>
+                </center>
+        </td>
+        <td style="margin: 0 auto; 
+          border: 3px solid black; background-color: white;">
+            <center>
+            <output id="potarea"></output>
+                </center>
+        </td>
+        <td style="margin: 0 auto;  
+          border: 3px solid black; background-color: white;">
+            <center>
+            <output id="potareahalf"></output>
+                </center>
+        </td>
+
+    </tr>
+</table>        
+
+      <br>
+      <b>Example</b>: try Pot = 24 and Corns = 228 to see when the model is wrong.
+      <br>
+      <br>
+
+    <!--  <strong id="areas" ></strong>  -->
+
+      
+<!--
+===================================================
+=================================================== 
+=================================================== 
+=================================================== 
+-->
+<script>
+const W=[-0.0624,3.5985,-7.6331], MU=[25.407212622088654,264.23553719008265], SD=[4.928206641908929,189.63793977913434];
+const $=id=>document.getElementById(id);
+
+    
+function show(){
+    
+  const cellw = document.getElementById("wrongmodel");
+  const text2 = cellw.textContent.toLowerCase();
+
+    
+  const p=+$("pn").value,c=+$("cn").value;
+  if(!$("pn").value||!$("cn").value){$("prob").textContent="–";for(const i of ["verdict","comp","areas","rule"])$(i).textContent="";return;}
+  const q=1/(1+Math.exp(-(W[0]+W[1]*(p-MU[0])/SD[0]+W[2]*(c-MU[1])/SD[1])));
+  const half=Math.PI*p*p/8, yes=q>=0.50, truth=c<=half;
+    
+  $("prob").textContent=(q*100).toFixed(1)+"%";
+  $("comp").textContent=((1-q)*100).toFixed(1)+"%";
+    
+  [$("areas")].textContent="Total Corns: "+c+"\nPot Width: "+p+"\nPot Area: "+(2*half).toFixed(1)+"\nHalf of the Pot Area: "+half.toFixed(1)+"\nPredicted Percentage: "+(q*100).toFixed(1)+"%";
+    
+  $("corns").textContent=c;  
+  $("potwidth").textContent=p;  
+  $("potarea").textContent=(2*half).toFixed(1);
+  $("potareahalf").textContent=half.toFixed(1);
+
+$("presult").textContent=(yes?"1 \n(all pop)":"0 (some burns, not all pop)");
+  $("exactrule").textContent=(truth?1:0)+(yes===truth?"":" - the model is wrong here");
+
+    
+    $("verdict").textContent="Predicted result: "+(yes?"1 (all pop)":"0 (some burns, not all pop)");
+  $("verdict").style.color=yes?"var(--yes)":"var(--no)";
+  $("rule").textContent="Exact rule result: "+(truth?1:0)+(yes===truth?"":" - the model is wrong here");
+
+
+}
+for(const k of ["p","c"]){
+  $(k+"n").oninput=()=>{$(k+"r").value=$(k+"n").value;show()};
+  $(k+"r").oninput=()=>{$(k+"n").value=$(k+"r").value;show()};
+
+}
+    
+   
+show();
+</script>
+
+
+<footer style="text-align: center; padding: 7px; color: #A0D199; font-size: 14px;">
+   pai final project: me and my popcorn &copy; dec 2026
+</footer>
+      
+
+  </div>
+
+
+  <div id="tab7" class="tab-panel" role="tabpanel" style="background-color:#ffffb3;">
+
+      <p>
+      <center>
+      <img src="pai-grad.png" alt="PAI Graduate" width="250">
+      </center>
+          </p>
+
+<footer style="text-align: center; padding: 7px; color: #A0D199; font-size: 14px;">
+   pai final project: me and my popcorn &copy; dec 2026
+</footer>
+      
+  </div>
+    
+    
+  <script>
+    const buttons = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.tab-panel');
+
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        // 1. Remove 'active' class from all buttons and panels
+        buttons.forEach(btn => btn.classList.remove('active'));
+        panels.forEach(panel => panel.classList.remove('active'));
+
+        // 2. Add 'active' class to the clicked button
+        button.classList.add('active');
+
+        // 3. Show the matching content panel
+        const targetId = button.getAttribute('data-target');
+        document.getElementById(targetId).classList.add('active');
+      });
+    });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+  </script>
+
+</body>
+</html>
